@@ -2185,7 +2185,7 @@ GB-MPR-191CU,GB-COH-NO000191,Mallard Credit Union Limited,sameas,Mutual companie
 GB-MPR-191IP,GB-COH-NP000191,I N C I Housing Association Limited,sameas,Mutual companies
 GB-MPR-191SA,GB-COH-RS000191,Markham and District Miners Welfare Society,sameas,Mutual companies
 GB-MPR-19208R,GB-COH-IP19208R,Woollensbrook Housing Society Limited,sameas,Mutual companies
-GB-MPR-1920RS,GB-COH-SP1920RS,Loretto Housing Association Limited,sameas,Mutual companies
+GB-MPR-1920RS,GB-COH-SP1920RS,Wheatley Homes Loretto Limited,sameas,Mutual companies
 GB-MPR-19223R,GB-COH-IP19223R,Clare Park Private Retirement Residences Limited,sameas,Mutual companies
 GB-MPR-19225R,GB-COH-IP19225R,Wandle Housing Association Limited,sameas,Mutual companies
 GB-MPR-19227R,GB-COH-IP19227R,New Headingley Club Limited,sameas,Mutual companies
@@ -6689,7 +6689,7 @@ GB-MPR-31207R,GB-COH-IP031207,Blackdyke AD Farmers Limited,sameas,Mutual compani
 GB-MPR-31209R,GB-COH-IP031209,Marjorum Beehive Association Limited,sameas,Mutual companies
 GB-MPR-31210R,GB-COH-IP031210,South Liverpool Homes Limited,sameas,Mutual companies
 GB-MPR-31211R,GB-COH-IP031211,Flagship Housing Limited,sameas,Mutual companies
-GB-MPR-31213R,GB-COH-IP031213,Wrabness Community Shop Ltd,sameas,Mutual companies
+GB-MPR-31213R,GB-COH-IP031213,Wrabness Community Shop Limited,sameas,Mutual companies
 GB-MPR-31214R,GB-COH-IP031214,Generation Community Limited,sameas,Mutual companies
 GB-MPR-31215R,GB-COH-IP031215,"Erimus Quoit Rifle,Social Club and Institute Limited",sameas,Mutual companies
 GB-MPR-31216R,GB-COH-IP031216,Onward Group limited,sameas,Mutual companies
@@ -8626,7 +8626,7 @@ GB-MPR-4912,GB-COH-RS004912,"Brafield On The Green Community, Sports & Social Cl
 GB-MPR-4915,GB-COH-RS004915,Camberwell Housing Co-operative Limited,sameas,Mutual companies
 GB-MPR-4916,GB-COH-RS004916,Greetland Social Club Limited,sameas,Mutual companies
 GB-MPR-4917,GB-COH-RS004917,Royal British Legion Scotland Club (Millport) Limited,sameas,Mutual companies
-GB-MPR-4918,GB-COH-RS004918,Morrell House Housing Co-operative Limited,sameas,Mutual companies
+GB-MPR-4918,GB-COH-RS004918,CHA One Limited,sameas,Mutual companies
 GB-MPR-4919,GB-COH-RS004919,Royal British Legion Scotland Club (Thurso) Limited,sameas,Mutual companies
 GB-MPR-4920,GB-COH-RS004920,Haslington Cosey Social Club and Institute Limited,sameas,Mutual companies
 GB-MPR-4921,GB-COH-RS004921,Royal British Legion Scotland Club (Banchory & District) Limited,sameas,Mutual companies
@@ -9278,7 +9278,15 @@ GB-MPR-5639,GB-COH-RS005639,Leyburn Road Leisure Garden & Allotments Limited,sam
 GB-MPR-5641,GB-COH-RS005641,Energy Local Southwell Area Limited,sameas,Mutual companies
 GB-MPR-5643,GB-COH-RS005643,Fitzroy Park Allotment Association Limited,sameas,Mutual companies
 GB-MPR-5644,GB-COH-RS005644,1ten Housing Limited,sameas,Mutual companies
+GB-MPR-5646,GB-COH-RS005646,The Holden Bush Allotments Limited,sameas,Mutual companies
+GB-MPR-5648,GB-COH-RS005648,Campion Hills Allotments Society Cooperative Limited,sameas,Mutual companies
+GB-MPR-5649,GB-COH-RS005649,Untoward Books Limited,sameas,Mutual companies
 GB-MPR-564C,GB-COH-IP00564C,Thorne Credit Union Limited,sameas,Mutual companies
+GB-MPR-5650,GB-COH-RS005650,The Barely Co-operative Limited,sameas,Mutual companies
+GB-MPR-5651,GB-COH-RS005651,The Uhuru Consortium Limited,sameas,Mutual companies
+GB-MPR-5653,GB-COH-RS005653,Energy Local East Loch Lomond Limited,sameas,Mutual companies
+GB-MPR-5658,GB-COH-RS005658,Emerald Hull Co-operative Limited,sameas,Mutual companies
+GB-MPR-5659,GB-COH-RS005659,Wincheap & District Allotment Society Limited,sameas,Mutual companies
 GB-MPR-565C,GB-COH-IP00565C,Medway Credit Union Limited,sameas,Mutual companies
 GB-MPR-567C,GB-COH-IP00567C,South Birmingham Community Credit Union Limited,sameas,Mutual companies
 GB-MPR-5694R,GB-COH-IP05694R,Dunston House Mechanics Social Club and Institute Limited,sameas,Mutual companies
@@ -12295,6 +12303,7 @@ GB-MPR-9859R,GB-COH-IP09859R,Wolstanton Bowling Club Limited,sameas,Mutual compa
 GB-MPR-9862,GB-COH-RS009862,Ashton Court Mansion Trust,sameas,Mutual companies
 GB-MPR-9864,GB-COH-RS009864,Danehill & Chelwood Gate Community Benefit Society Limited,sameas,Mutual companies
 GB-MPR-9866,GB-COH-RS009866,Our Community Enterprise Limited,sameas,Mutual companies
+GB-MPR-9867,GB-COH-RS009867,Brandeston Community Pub Limited,sameas,Mutual companies
 GB-MPR-9869,GB-COH-RS009869,Bickleigh Mill Community Benefit Society Limited,sameas,Mutual companies
 GB-MPR-9871,GB-COH-RS009871,Little Hereford Community Benefit Society Limited,sameas,Mutual companies
 GB-MPR-9872,GB-COH-RS009872,Courageous Futures,sameas,Mutual companies
@@ -12314,16 +12323,33 @@ GB-MPR-9884,GB-COH-RS009884,Sutton Affordable Living Limited,sameas,Mutual compa
 GB-MPR-9884R,GB-COH-IP09884R,Hazelwood Lawn Tennis and Squash Club Limited,sameas,Mutual companies
 GB-MPR-9885,GB-COH-RS009885,Brierfield and Nelson Community Land Trust Limited,sameas,Mutual companies
 GB-MPR-9886,GB-COH-RS009886,Brixton Traders & Community Association Limited,sameas,Mutual companies
-GB-MPR-9888,GB-COH-RS009888,Lodden Homes Limited,sameas,Mutual companies
+GB-MPR-9887,GB-COH-RS009887,Kenley Community Benefit Society Limited,sameas,Mutual companies
+GB-MPR-9888,GB-COH-RS009888,Loddon Homes Limited,sameas,Mutual companies
 GB-MPR-9889,GB-COH-RS009889,Lighthouse Properties CCBS Limited,sameas,Mutual companies
 GB-MPR-9890,GB-COH-RS009890,Emmaus Homes Limited,sameas,Mutual companies
+GB-MPR-9891,GB-COH-RS009891,Bat and Ball Holmer Green Community Benefit Society Limited,sameas,Mutual companies
+GB-MPR-9892,GB-COH-RS009892,Surfleet Shipmates Community Project Limited,sameas,Mutual companies
+GB-MPR-9893,GB-COH-RS009893,Stoke Climsland Community Shop Limited,sameas,Mutual companies
 GB-MPR-9893R,GB-COH-IP09893R,Seacombe Conservative and Unionist Club Limited,sameas,Mutual companies
+GB-MPR-9894,GB-COH-RS009894,CommonWatt Limited,sameas,Mutual companies
+GB-MPR-9898,GB-COH-RS009898,Castle Vale Community Power Limited,sameas,Mutual companies
+GB-MPR-9899,GB-COH-RS009899,Pantri Dyffryn Nantlle Cyfyngedig,sameas,Mutual companies
 GB-MPR-98C,GB-COH-IP00098C,Citysave Credit Union Limited,sameas,Mutual companies
 GB-MPR-98CU,GB-COH-NO000098,Beechview Antigonish Credit Union Limited,sameas,Mutual companies
 GB-MPR-98IP,GB-COH-NP000098,Carmen Attested Sales Limited,sameas,Mutual companies
 GB-MPR-98SA,GB-COH-RS0098SA,Newdigate Colliery and District Sports and Social Club,sameas,Mutual companies
 GB-MPR-98W,GB-COH-RS00098W,Lostwithiel Social Club,sameas,Mutual companies
+GB-MPR-9900,GB-COH-RS009900,Sleaford & District Community Energy Limited,sameas,Mutual companies
 GB-MPR-9900R,GB-COH-IP09900R,Leek Bowling Club Limited,sameas,Mutual companies
+GB-MPR-9901,GB-COH-RS009901,The R3 Pathway,sameas,Mutual companies
+GB-MPR-9902,GB-COH-RS009902,Phoenix Energy North Derbyshire Limited,sameas,Mutual companies
+GB-MPR-9903,GB-COH-RS009903,Ashford Community Energy Limited,sameas,Mutual companies
+GB-MPR-9904,GB-COH-RS009904,The Reid For The Community (CBS) Limited,sameas,Mutual companies
+GB-MPR-9905,GB-COH-RS009905,Burnley Groundbreakers Community Land Trust Limited,sameas,Mutual companies
+GB-MPR-9906,GB-COH-RS009906,Sutton Community Energy Limited,sameas,Mutual companies
+GB-MPR-9907,GB-COH-RS009907,Ayton Community Pub Group Limited,sameas,Mutual companies
+GB-MPR-9909,GB-COH-RS009909,Friends of the Newhay Community Land Trust Limited,sameas,Mutual companies
+GB-MPR-9910,GB-COH-RS009910,Axe Vale Arts Chapel Society,sameas,Mutual companies
 GB-MPR-991RS,GB-COH-SP0991RS,Motherwell United Services Club Limited,sameas,Mutual companies
 GB-MPR-991W,GB-COH-RS000991,St Philip's Men's Social Club,sameas,Mutual companies
 GB-MPR-9923R,GB-COH-IP09923R,Mardy Conservative Working Men's Club Limited,sameas,Mutual companies
